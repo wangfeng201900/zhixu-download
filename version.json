@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0.0",
+  "displayVersion": "2.0.0",
+  "channel": "stable",
+  "sha256": "ad87482b1a4b374ab711167e89c0c6da53a7aea936b7642f8988d958418284c3",
+  "downloadPage": "https://wangfeng201900.github.io/zhixu-download/",
+  "downloadUrl": "https://zhixu-app-download-1678792398838197.oss-cn-hangzhou.aliyuncs.com/ZhixuLauncher.exe",
+  "releasedAt": "2026-12-10",
+  "releaseNotes": "按截图重做 1208-1 资料目录，新增本机直播转写检索和分类导航。",
+  "size": 6029824
+}
