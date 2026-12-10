@@ -1,11 +1,11 @@
 {
-  "version": "2.0.0.0",
-  "displayVersion": "2.0.0",
+  "version": "2.0.1.0",
+  "displayVersion": "2.0.1",
   "channel": "stable",
-  "sha256": "ad87482b1a4b374ab711167e89c0c6da53a7aea936b7642f8988d958418284c3",
+  "sha256": "844ed4797ebdfabc34daa721ef2226c85cc44734eec8c93c45642417c1870922",
   "downloadPage": "https://wangfeng201900.github.io/zhixu-download/",
   "downloadUrl": "https://zhixu-app-download-1678792398838197.oss-cn-hangzhou.aliyuncs.com/ZhixuLauncher.exe",
   "releasedAt": "2026-12-10",
-  "releaseNotes": "按截图重做 1208-1 资料目录，新增本机直播转写检索和分类导航。",
+  "releaseNotes": "参照原图的八类资料目录、直播原话检索和跨境AI问答范围跳转。",
   "size": 6029824
 }
