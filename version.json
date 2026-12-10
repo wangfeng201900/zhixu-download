@@ -1,11 +1,11 @@
 {
-  "version": "2.0.2.0",
-  "displayVersion": "2.0.2",
+  "version": "2.1.0.0",
+  "displayVersion": "2.1.0",
   "channel": "stable",
-  "sha256": "8f8380f54c81c00724bfebf8971b951e8f54ebe85721646e7afd4d734d2ac55b",
+  "sha256": "2cb360bdb6ca2c92b6275d09b374baf64e2bf07f5d183655f09a3ad5a959b50b",
   "downloadPage": "https://wangfeng201900.github.io/zhixu-download/",
   "downloadUrl": "https://zhixu-app-download-1678792398838197.oss-cn-hangzhou.aliyuncs.com/ZhixuLauncher.exe",
   "releasedAt": "2026-12-10",
-  "releaseNotes": "主页新增常驻使用说明入口，介绍资料导入、直播实录定位、朗读、知识问答、复习与本机备份。",
-  "size": 6035968
+  "releaseNotes": "内置 279 份学习资料目录与 24 个知识主题，支持原件在线播放、后台下载、暂停续传、完整性校验和离线语音组件自动准备。",
+  "size": 10307584
 }

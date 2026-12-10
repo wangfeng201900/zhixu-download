@@ -6,12 +6,12 @@
 <title>知序 · 个人学习工作台 — 下载</title>
 <style>
   :root {
-    --bg: #f6f7f9;
+    --bg: #f5f6ef;
     --card: #ffffff;
     --ink: #1c2430;
     --sub: #5b6777;
     --line: #e3e7ed;
-    --brand: #2f6fed;
+    --brand: #214733;
     --brand-ink: #ffffff;
   }
   * { box-sizing: border-box; }
@@ -42,7 +42,8 @@
     font-size: 17px;
     font-weight: 600;
   }
-  .btn:hover { opacity: .92; }
+  .btn { transition: transform .22s ease, box-shadow .22s ease; }
+  .btn:hover { transform: translateY(-4px) scale(1.03); box-shadow: 0 12px 28px #21473330; }
   .meta { color: var(--sub); font-size: 14px; margin-top: 14px; }
   h2 { font-size: 19px; margin: 0 0 12px; }
   ol, ul { margin: 0; padding-left: 22px; }
@@ -65,17 +66,18 @@
   <div class="card">
     <h2>下载应用</h2>
     <a class="btn" href="https://zhixu-app-download-1678792398838197.oss-cn-hangzhou.aliyuncs.com/ZhixuLauncher.exe">下载 ZhixuLauncher.exe</a>
-    <p class="meta">版本 2.0.2 · 绿色单文件 · Windows 10 及以上</p>
-    <p class="meta">SHA256：<code>8f8380f54c81c00724bfebf8971b951e8f54ebe85721646e7afd4d734d2ac55b</code></p>
+    <p class="meta">版本 2.1.0 · 启动程序 10.31 MB · Windows 10/11 x64</p>
+    <p class="meta">SHA256：<code>2cb360bdb6ca2c92b6275d09b374baf64e2bf07f5d183655f09a3ad5a959b50b</code></p>
   </div>
 
   <div class="card">
-    <h2>2.0.2 更新：主页新增使用说明入口</h2>
-    <p>登录进入「学习总览」后，主页会显示「第一次使用知序？」卡片，点击即可查看分步骤使用说明；左侧也新增常驻「使用说明」入口。说明涵盖资料导入、直播实录时间定位、朗读、知识问答、复习与本机数据备份。</p>
-    <p>1208-1 改为搜索式资料目录，提供全部、跨境AI问答、GitHub 文档、课程资料、直播实录、直播回放、答疑记录、团队会议八个入口。</p>
-    <p>直播实录可搜索本机已转写的原话，点击结果可回到对应视频时间；保留主题、格式、来源筛选与原文件下载。</p>
-    <p><strong>旧用户更新：</strong>关闭知序启动器，把新版 EXE 放回原程序目录并替换旧 EXE，继续使用原桌面入口。请保留原“运行数据”文件夹，使用同一个 Windows 账户。原有有效卡密继续可用。</p>
-    <p>旧版不支持远程自动覆盖，需手动更新一次。本版在联网启动时检查新版本并提供下载入口。目录显示各电脑已有的资料，不会自动下载别人的课程视频。</p>
+    <h2>2.1.0 更新：应用和学习资料一起到达</h2>
+    <p><strong>279 份资料 · 24 个知识主题 · 9 份视频文字稿。</strong>首次打开即能查看分类目录，另补入 D 盘的云砚智学配套技能包。</p>
+    <p>视频、文档和附件支持在线打开。完整原件与离线语音组件约 <strong>9.81 GB</strong>，会在首次联网后自动下载。主页及「云端资料同步」页面显示进度，支持暂停、继续、断点续传和文件完整性校验。</p>
+    <p>全部下载完成后可离线读取资料。新版本自带资料目录，语音运行环境自动准备，无需另装 Python。请为完整文件预留至少 12 GB 空间。</p>
+    <p><strong>旧用户更新：</strong>关闭旧启动器，把新版 EXE 放回原程序目录。保留原“运行数据”文件夹，使用同一个 Windows 账户。原有有效卡密继续可用，个人笔记和进度不会被课程更新覆盖。</p>
+    <p>旧版需要手动更新一次；2.1.0 此后会在启动及运行中检查课程资料更新。应用程序版本升级仍通过下载页完成。</p>
+    <p><a href="https://zhixu-app-download-1678792398838197.oss-cn-hangzhou.aliyuncs.com/library/releases/2026-12-10-library-1/ZhixuSource-2.1.0.zip">下载应用源码与构建说明（ZIP）</a></p>
   </div>
 
   <div class="card">
@@ -85,7 +87,7 @@
       <li>首次打开会显示本机设备码。点击「复制设备码」，发给为你签发知序卡密的管理员</li>
       <li>收到卡密后，在激活窗口粘贴并点击「激活知序」，浏览器会打开学习工作台</li>
       <li>同一 Windows 账户在有效期内可离线使用，到期可在启动器的「授权与续期」中输入新卡密</li>
-      <li>启动器窗口需保持运行；关闭窗口即停止服务。联网时会自动检查知序更新</li>
+      <li>启动器窗口需保持运行；关闭窗口即停止服务。联网时会自动检查知序更新并下载共享学习资料</li>
     </ol>
   </div>
 
@@ -103,11 +105,11 @@
     <ul>
       <li>课程信息、笔记、学习记录保存在你本机浏览器中</li>
       <li>在「设置 → 数据与隐私」可导出 JSON 备份</li>
-      <li>首次启动内置示例课程，可自行导入本地视频与 TXT/SRT/VTT 文字稿</li>
+      <li>首次启动内置共享学习资料目录；完整原件在联网后下载，个人笔记和模型密钥只保存在本机</li>
     </ul>
   </div>
 
-  <p class="foot">知序 2.0.2 · 桌面启动器会在联网时检查更新 · 更新日期：2026-12-10</p>
+  <p class="foot">知序 2.1.0 · 桌面启动器会在联网时检查更新 · 更新日期：2026-12-10</p>
 </div>
 </body>
 </html>
