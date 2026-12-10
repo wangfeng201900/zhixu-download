@@ -1,8 +1,8 @@
 {
-  "version": "2.1.0.0",
-  "displayVersion": "2.1.0",
+  "version": "2.1.1.0",
+  "displayVersion": "2.1.1",
   "channel": "stable",
-  "sha256": "2cb360bdb6ca2c92b6275d09b374baf64e2bf07f5d183655f09a3ad5a959b50b",
+  "sha256": "769cd62d643ce495cc2f34aa591a446ff989382dec360a32258373987b1fe135",
   "downloadPage": "https://wangfeng201900.github.io/zhixu-download/",
   "downloadUrl": "https://zhixu-app-download-1678792398838197.oss-cn-hangzhou.aliyuncs.com/ZhixuLauncher.exe",
   "releasedAt": "2026-12-10",
